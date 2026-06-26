@@ -34,25 +34,21 @@ I enjoy turning ideas into real applications, learning new technologies, and con
 
 ### Project 1
 
-**Description:** Add your project description here.
+**ArtisanConnect** — Plateforme e-commerce qui connecte les artisans africains talentueux avec des acheteurs du monde entier. Valorise l'artisanat africain à travers un catalogue numérique, un espace artisan dédié et des paiements Mobile Money sécurisés.
 
 **Tech Stack:**
-
 * React
 * Laravel
 * MySQL
 
 **Key Features:**
+* Catalogue multi-catégories (Peinture, Bijoux, Sculpture, Artisanat)
+* Espace artisan avec gestion des créations et commandes
+* Paiement sécurisé via Mobile Money et moyens locaux
 
-* Feature 1
-* Feature 2
-* Feature 3
-
-🔗 Demo:
+🔗 Demo: https://artisan-connect-cyud.onrender.com/
 
 🔗 Repository:
-
----
 
 ### Project 2
 
