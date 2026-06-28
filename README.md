@@ -34,7 +34,7 @@ I enjoy turning ideas into real applications, learning new technologies, and con
 
 ### Project 1
 
-**ArtisanConnect** — Plateforme e-commerce qui connecte les artisans africains talentueux avec des acheteurs du monde entier. Valorise l'artisanat africain à travers un catalogue numérique, un espace artisan dédié et des paiements Mobile Money sécurisés.
+**ArtisanConnect** — E-commerce platform connecting talented African artisans with buyers worldwide. Promotes African craftsmanship through a digital catalog, a dedicated artisan space, and secure Mobile Money payments.
 
 **Tech Stack:**
 * React
@@ -42,16 +42,18 @@ I enjoy turning ideas into real applications, learning new technologies, and con
 * MySQL
 
 **Key Features:**
-* Catalogue multi-catégories (Peinture, Bijoux, Sculpture, Artisanat)
-* Espace artisan avec gestion des créations et commandes
-* Paiement sécurisé via Mobile Money et moyens locaux
+* Multi-category catalog (Painting, Jewelry, Sculpture, Crafts)
+* Artisan dashboard for managing creations and orders
+* Secure payments via Mobile Money and local methods
 
 🔗 Demo: https://artisan-connect-cyud.onrender.com/
+🔗 Repository: https://github.com/DevDinast/Artisan_Connect
 
-🔗 Repository:https://github.com/DevDinast/Artisan_Connect
+---
 
 ### Project 2
-**UpKeep** — Plateforme SaaS de gestion de maintenance assistée (GMAO) multi-tenant développée pour le Ministère du Tourisme, de la Culture et des Arts du Bénin (MTCA). Centralise la gestion des incidents, ordres de travail, équipements et stocks avec assistance IA intégrée.
+
+**UpKeep** — Multi-tenant SaaS CMMS (Computerized Maintenance Management System) built for the Ministry of Tourism, Culture and Arts of Benin (MTCA). Centralizes incident management, work orders, equipment tracking, and inventory with integrated AI assistance.
 
 **Tech Stack:**
 * React 18 + TypeScript
@@ -59,12 +61,14 @@ I enjoy turning ideas into real applications, learning new technologies, and con
 * MySQL (Aiven) + Docker
 
 **Key Features:**
-* Gestion multi-rôles : déclarant, technicien, superviseur, admin
-* Assistant IA Kéa (Gemini API) pour description d'incidents et rapports de clôture automatiques
-* Affectation intelligente des techniciens par compétences et disponibilité
+* Multi-role management: reporter, technician, supervisor, admin
+* AI assistant Kéa (Gemini API) for incident description and automatic closure reports
+* Smart technician assignment based on skills and availability
 
 🔗 Demo: https://upkeep-frontend.onrender.com
 🔗 Repository: https://github.com/UPKEEP-ORG/Upkeep-I
+
+---
 
 ## 🎯 Current Goals
 
