@@ -48,51 +48,23 @@ I enjoy turning ideas into real applications, learning new technologies, and con
 
 🔗 Demo: https://artisan-connect-cyud.onrender.com/
 
-🔗 Repository:
+🔗 Repository:https://github.com/DevDinast/Artisan_Connect
 
 ### Project 2
-
-**Description:** Add your project description here.
-
-**Tech Stack:**
-
-* Technology 1
-* Technology 2
-* Technology 3
-
-**Key Features:**
-
-* Feature 1
-* Feature 2
-* Feature 3
-
-🔗 Demo:
-
-🔗 Repository:
-
----
-
-### Project 3
-
-**Description:** Add your project description here.
+**UpKeep** — Plateforme SaaS de gestion de maintenance assistée (GMAO) multi-tenant développée pour le Ministère du Tourisme, de la Culture et des Arts du Bénin (MTCA). Centralise la gestion des incidents, ordres de travail, équipements et stocks avec assistance IA intégrée.
 
 **Tech Stack:**
-
-* Technology 1
-* Technology 2
-* Technology 3
+* React 18 + TypeScript
+* Laravel 11
+* MySQL (Aiven) + Docker
 
 **Key Features:**
+* Gestion multi-rôles : déclarant, technicien, superviseur, admin
+* Assistant IA Kéa (Gemini API) pour description d'incidents et rapports de clôture automatiques
+* Affectation intelligente des techniciens par compétences et disponibilité
 
-* Feature 1
-* Feature 2
-* Feature 3
-
-🔗 Demo:
-
-🔗 Repository:
-
----
+🔗 Demo: https://upkeep-frontend.onrender.com
+🔗 Repository: https://github.com/UPKEEP-ORG/Upkeep-I
 
 ## 🎯 Current Goals
 
