@@ -46,7 +46,7 @@ I enjoy turning ideas into real applications, learning new technologies, and con
 * Artisan dashboard for managing creations and orders
 * Secure payments via Mobile Money and local methods
 
-🔗 Demo: https://artisan-connect-cyud.onrender.com/
+🔗 Demo: https://artisan-connect-01.netlify.app/
 🔗 Repository: https://github.com/DevDinast/Artisan_Connect
 
 ---
